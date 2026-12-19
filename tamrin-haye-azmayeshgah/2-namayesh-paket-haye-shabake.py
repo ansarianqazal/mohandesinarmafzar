@@ -3,7 +3,7 @@ Tamrin 2: Daryaft va namayesh 100 packet az kart-e shabake
 Install: pip install scapy
 Run as Administrator/root if packet capture permission is required.
 """
-from scapy.all import sniff, get_if_list, IP, IPv6, TCP, UDP, ICMP, packet
+from scapy.all import sniff, get_if_list, IP, IPv6, TCP, UDP, ICMP
 
 
 def protocol_name(pkt):
